@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Accessibility Example</title>
+</head>
+<body>
+
+<header>
+    <h1>Accessible Form & Navigation</h1>
+</header>
+
+<!-- Accessible Navigation -->
+<nav>
+    <ul>
+        <li><a href="#form">Form</a></li>
+        <li><a href="#image">Image</a></li>
+    </ul>
+</nav>
+
+<section id="form">
+    <h2>Accessible Form</h2>
+
+    <form>
+        <!-- Proper label usage -->
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name"><br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email"><br><br>
+
+        <input type="submit" value="Submit">
+    </form>
+</section>
+
+<section id="image">
+    <h2>Accessible Image</h2>
+
+    <!-- Image with meaningful alt text -->
+    <img src="student.jpg" alt="Student studying on a laptop at a desk" width="200">
+
+    <p>
+        The <b>alt</b> attribute helps screen readers describe images to visually
+        impaired users and improves accessibility.
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 Accessible Web Page</p>
+</footer>
+
+</body>
+</html>
